@@ -5,7 +5,7 @@
 <br />
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=C9D1D9&center=true&vCenter=true&width=650&lines=Building+embedded+systems%2C+autonomous+bots+%26+edge+AI;From+bare-metal+microcontrollers+to+computer+vision+pipelines" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=C9D1D9&center=true&vCenter=true&width=650&lines=I+am+an+engineer+who+is+learning+to+become+a+better+programmer" alt="Typing SVG" />
 </div>
 
 ---
