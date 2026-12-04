@@ -67,9 +67,3 @@
 | **Sign Language Recognition** | `Computer Vision` | Real-time static A–Z ASL recognition pipeline (**MediaPipe** hand landmarks → classifier → **Flask** live inference server). |
 
 ---
-
-### `03` // TELEMETRY
-
-<div align="center">
-  <img src="./assets/telemetry.svg" alt="System Telemetry" width="100%" />
-</div>
